@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poka Friends Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <h1 class="logo"><img src="img/logo.png" alt="PokaFriends Logo" class="header-logo-img">PokaFriends</h1>
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="desktop-menu">
+                <a href="#overview">Overview</a>
+                <a href="#persona">Target Persona</a>
+                <a href="#principles">Principles</a>
+                <a href="#process">AI Process</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <section class="hero-section">
+            <div class="hero-text-side">
+                <span class="badge">AI Collaborative Project</span>
+                <h2 class="hero-title">
+                    포근함으로 당신을 채워줄 캐릭터 브랜드,<br>
+                    <strong>웹 커머스로 마주하는 포카프렌즈</strong>
+                </h2>
+                <p class="hero-desc">
+                    귀여운 포카 캐릭터를 어떻게 하면 세상에 더 잘 알릴 수 있을까 고민했습니다. 귀여움 가득한 커머스 웹 구현 과정을 소개합니다.
+                </p>
+                <div class="hero-buttons">
+                    <div class="button-poka-wrapper">
+                        <a href="https://poka-ecommerce-6il6rmoiz-minha86ibo-progs-projects.vercel.app"
+                            class="btn btn-primary" target="_blank" rel="noopener noreferrer">실시간 웹사이트 보기</a>
+                        <div class="poka-character-live">
+                            <img src="img/pokacute.png" alt="Poka Character">
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-secondary" id="openInquiryModalBtn">이메일 문의하기</a>
+                </div>
+            </div>
+
+            <div class="hero-graphic-side">
+                <div class="mockup-wrapper">
+                    <div class="phone-mockup">
+                        <div class="mockup-screen">
+                            <img src="img/mockup_best.png" alt="Poka Plush Showcase" class="animated-diorama">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="overview" class="content-section project-overview">
+            <h3 class="section-title">Project Overview</h3>
+            <div class="overview-text-block">
+                <p class="section-desc">
+                    귀여운 '포카' 브랜드 아이덴티티를 살려 UIUX 디자인을 진행하고, 이를 사용자가 직관적으로 경험할 수 있도록 커머스 웹 사이트로 구현했습니다.
+                </p>
+                <p class="section-desc">
+                    포카프렌즈의 브랜드 스토리가 자연스럽게 녹아들 수 있도록, 부드러운 톤앤매너와 직관적인 인터페이스를 설계하는 데 중점을 두었습니다.
+                </p>
+            </div>
+
+            <div class="tech-grid ia-container">
+                <div class="tech-item ia-box domino-1"><span class="tech-icon html">HTML</span>
+                    <p>HTML5</p>
+                </div>
+                <div class="tech-item ia-box domino-2"><span class="tech-icon css">CSS</span>
+                    <p>CSS3</p>
+                </div>
+                <div class="tech-item ia-box domino-3"><span class="tech-icon js">JS</span>
+                    <p>JavaScript</p>
+                </div>
+                <div class="tech-item ia-box domino-4"><span class="tech-icon ai">AI</span>
+                    <p>AI Tools</p>
+                </div>
+                <div class="tech-item ia-box domino-5"><span class="tech-icon github">Git</span>
+                    <p>GitHub</p>
+                </div>
+                <div class="tech-item ia-box domino-6"><span class="tech-icon figma">Fig</span>
+                    <p>Figma</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="persona" class="content-section target-persona reveal-element">
+            <h3 class="section-title">Target Persona</h3>
+            <p class="section-desc">포카프렌즈의 핵심 타겟인 2030 감성 소비층과 3040 실용 오피스 유저의 니즈를 동시에 분석하여 사용자 중심의 환경을 설계했습니다.</p>
+
+            <div class="persona-container">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"
+                            style="background-image: linear-gradient(to bottom, rgba(0,0,0,0) 50%, rgba(0,0,0,0.6) 100%), url('img/woman.png');">
+                            <div class="front-info">
+                                <h4>김다은 <span class="age-job">(28세, 마케터)</span></h4>
+                                <span class="badge-tag primary-tag">2030 감성·힐링 소비</span>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <div class="persona-info-block">
+                                <h5>Goals & Lifestyle</h5>
+                                <p class="persona-text">삭막한 모니터 앞 공간을 귀여운 포카 인형과 키링으로 꾸미며 일상 속 심리적 위로와 소확행을 얻는
+                                    데스크테리어족입니다.</p>
+                            </div>
+                            <div class="persona-info-block">
+                                <h5>UX Solution</h5>
+                                <p class="persona-text">브랜드 고유의 포근한 무드에 온전히 몰입할 수 있도록 복잡한 요소를 배제하고 감성적인 미니멀 비주얼 레이아웃을
+                                    제공합니다.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front"
+                            style="background-image: linear-gradient(to bottom, rgba(0,0,0,0) 50%, rgba(0,0,0,0.6) 100%), url('img/man.png');">
+                            <div class="front-info">
+                                <h4>이준우 <span class="age-job">(37세, 기획자)</span></h4>
+                                <span class="badge-tag secondary-tag">3040 실용·오피스 소비</span>
+                            </div>
+                        </div>
+                        <div class="flip-card-back">
+                            <div class="persona-info-block">
+                                <h5>Goals & Lifestyle</h5>
+                                <p class="persona-text">업무 능률을 높여줄 데스크 매트, 마우스 패드 등 귀여우면서도 실제 업무 활용도가 높은 프리미엄 오피스 굿즈를
+                                    선호합니다.</p>
+                            </div>
+                            <div class="persona-info-block">
+                                <h5>UX Solution</h5>
+                                <p class="persona-text">바쁜 일상 속에서 빠르고 직관적인 탐색이 가능하도록 명확한 카테고리 분류와 편리한 모달 기반 1:1 문의
+                                    인터페이스를 구축했습니다.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="principles" class="content-section core-principles">
+            <h3 class="section-title">Core Design Principles</h3>
+
+            <div class="principles-layout-grid">
+                <div class="principle-card">
+                    <div class="card-icon">🎨</div>
+                    <h4>브랜드 색상과 일관된 무드</h4>
+                    <p>포카 캐릭터 고유의 포근하고 따뜻한 느낌을 전달하기 위해 베이지와 소프트 핑크 톤을 주조색으로 설정하고 일관된 감성을 유지했습니다.</p>
+                    <div class="card-preview">
+                        <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=500&q=80"
+                            alt="Moodboard">
+                    </div>
+                </div>
+
+                <div class="principle-card">
+                    <div class="card-icon">🛍️</div>
+                    <h4>사용자 중심의 서비스 설계</h4>
+                    <p>쇼핑몰의 핵심 기능인 상품 탐색부터 주문 결제까지의 여정을 단순화하고, 모바일 환경에서 한 손으로도 쉽게 조작할 수 있도록 배치했습니다.</p>
+                    <div class="card-preview">
+                        <img src="https://images.unsplash.com/photo-1555421689-491a97ff2040?w=500&q=80" alt="UI Layout">
+                    </div>
+                </div>
+            </div>
+            <section id="process" class="content-section process-section reveal-element">
+                <h3 class="section-title">AI Collaboration Process</h3>
+                <p class="section-desc">A 4-week technology roadmap illustrating organic collaboration with generative
+                    AI tools to build the Poka Friends e-commerce platform.</p>
+
+                <!-- Interactive Roadmap Diagram -->
+                <div class="roadmap-diagram">
+                    <div class="roadmap-line"></div> <!-- Dotted Connection Path Line -->
+
+                    <!-- STEP 01 -->
+                    <div class="roadmap-node nodetech-1">
+                        <div class="node-marker">01</div>
+                        <div class="node-card">
+                            <span class="node-week">WEEK 01</span>
+                            <h4>기획 & 리서치</h4>
+                            <div class="node-tags"><span>Perplexity</span><span>Claude</span></div>
+                            <p>시장 분석 및 2030·3040 직장인 다중 페르소나 수립을 통한 최적의 쇼핑 플로우 설계</p>
+                        </div>
+                    </div>
+
+                    <!-- STEP 02 -->
+                    <div class="roadmap-node nodetech-2">
+                        <div class="node-marker">02</div>
+                        <div class="node-card">
+                            <span class="node-week">WEEK 02</span>
+                            <h4>UI 화면 설계</h4>
+                            <div class="node-tags"><span>Figma</span><span>Stitch</span></div>
+                            <p>모바일 퍼스트 기준의 와이어프레임 기획 및 포근한 브랜드 아이덴티티 컴포넌트화</p>
+                        </div>
+                    </div>
+
+                    <!-- STEP 03 -->
+                    <div class="roadmap-node nodetech-3">
+                        <div class="node-marker">03</div>
+                        <div class="node-card">
+                            <span class="node-week">WEEK 03</span>
+                            <h4>웹 퍼블리싱</h4>
+                            <div class="node-tags"><span>HTML5</span><span>CSS3</span><span>JS</span></div>
+                            <p>시맨틱 마크업 및 미디어쿼리를 활용하여 기기별 깨짐이 없는 반응형 인터페이스 코드 구현</p>
+                        </div>
+                    </div>
+
+                    <!-- STEP 04 -->
+                    <div class="roadmap-node nodetech-4">
+                        <div class="node-marker">04</div>
+                        <div class="node-card">
+                            <span class="node-week">WEEK 04</span>
+                            <h4>테스트 & 배포</h4>
+                            <div class="node-tags"><span>디버깅</span><span>Vercel</span></div>
+                            <p>인터랙션 크로스 브라우징 정밀 검증 후 클라우드 스테이징 환경 최종 런칭</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="footer-banner">
+                <h3>귀여움을 만드는 기쁨과 가치를 아는 곳, <br class="mobile-break"><strong>포카프렌즈와 함께할 기회를 기다립니다.</strong></h3>
+                <div class="banner-logo-wrapper">
+                    <img src="img/logo.png" alt="PokaFriends Logo" class="banner-logo-img">
+                </div>
+            </section>
+    </main>
+
+    <footer class="footer-section">
+        <div class="footer-container">
+            <h4 class="footer-logo">PokaFriends</h4>
+            <p class="footer-bio">AI Collaborative E-Commerce Web Project</p>
+
+            <div class="footer-contact">
+                <span class="designer-name">Designed & Developed by Shin Min-ha</span>
+                <a href="mailto:minha86ibo@gmail.com" class="footer-email">minha86ibo@gmail.com</a>
+
+                <!-- GitHub Link Button Component -->
+                <a href="https://github.com" target="_blank" class="footer-github-btn" aria-label="GitHub Repository">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path
+                            d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                    </svg>
+                </a>
+            </div>
+
+            <p class="footer-copyright">&copy; 2026 PokaFriends. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <nav class="mobile-bottom-nav">
+        <a href="#" class="nav-item active">🏠<span>홈</span></a>
+        <a href="#" class="nav-item">🛍️<span>샵</span></a>
+        <a href="#" class="nav-item">❤️<span>위시</span></a>
+        <a href="#" class="nav-item">👤<span>마이</span></a>
+    </nav>
+
+    <!-- 1:1 Inquiry Modal -->
+    <div class="modal-overlay" id="inquiryModal">
+        <div class="modal-content">
+            <h2 class="modal-title">포카프렌즈 1:1 문의</h2>
+            <form id="inquiryForm" class="inquiry-form">
+                <div class="form-group">
+                    <label for="inquiryName">이름 <span class="required">*</span></label>
+                    <input type="text" id="inquiryName" placeholder="홍길동" required>
+                </div>
+                <div class="form-group">
+                    <label for="inquiryEmail">이메일 주소 <span class="required">*</span></label>
+                    <input type="email" id="inquiryEmail" placeholder="example@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="inquirySubject">문의 제목 <span class="required">*</span></label>
+                    <input type="text" id="inquirySubject" placeholder="문의하실 제목을 입력해주세요" required>
+                </div>
+                <div class="form-group">
+                    <label for="inquiryContent">문의 내용 <span class="required">*</span></label>
+                    <textarea id="inquiryContent" rows="5" placeholder="자세한 문의 내용을 남겨주시면 빠르게 답변해 드리겠습니다."
+                        required></textarea>
+                </div>
+                <div class="form-checkbox">
+                    <input type="checkbox" id="privacyConsent" required>
+                    <label for="privacyConsent">개인정보 수집 및 이용에 동의합니다. <span class="required">*</span></label>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" id="closeInquiryModalBtn">취소</button>
+                    <button type="submit" class="btn btn-primary">문의 접수하기</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
