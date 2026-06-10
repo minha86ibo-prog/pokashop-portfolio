@@ -73,8 +73,10 @@ img {
 }
 
 .header-logo-img {
-    height: 28px;
+    height: 48px;
     width: auto;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
 }
 
 .desktop-menu {
